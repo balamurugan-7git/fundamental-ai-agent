@@ -1,0 +1,26 @@
+sum_insured: 500000.0
+initial_waiting_days: 30
+specific_waiting_days: 730
+specific_waiting_conditions:
+- Cataract
+- Hernia
+- Gallbladder stones (Cholecystectomy)
+- Joint Replacement
+room_rent_limit_per_day: 5000.0
+copay_pct: 0.0
+filing_window_days: 30
+non_payable_keywords:
+- admission kit
+- sterile gloves
+- cotton
+- syringes
+- registration fees
+- attendant charges
+excluded_keywords:
+- Cosmetic
+- aesthetic
+- plastic surgery
+- Rhinoplasty
+- liposuction
+policy_id: POL-CARESHIELD-2026
+verified: false

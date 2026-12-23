@@ -1,0 +1,70 @@
+{
+  "claim_code": "CLM-HELD-002",
+  "split": "heldout",
+  "policy_id": "POL-MEDIGUARD-2026",
+  "policy_start_date": "2024-04-01",
+  "patient_name": "Harish Kumar",
+  "id_patient_name": "Harish Kumar",
+  "policy_number": "MG-501002",
+  "hospital_name": "Kaveri Specialty Center",
+  "diagnosis": "Enteric Fever",
+  "procedure": "IV Ceftriaxone Course",
+  "admission_date": "2026-07-15",
+  "discharge_date": "2026-07-18",
+  "claim_submitted_date": "2026-07-22",
+  "room_category": "Standard",
+  "room_rent_per_day": 4000.0,
+  "days_admitted": 3,
+  "declared_total_billed": 30000.0,
+  "line_items": [
+    {
+      "line_id": 1,
+      "description": "Standard Bed Rent",
+      "service_date": "2026-07-15",
+      "quantity": 3,
+      "unit_price": 4000.0,
+      "billed_amount": 12000.0
+    },
+    {
+      "line_id": 2,
+      "description": "CBC w/ diff & Widal",
+      "service_date": "2026-07-16",
+      "quantity": 1,
+      "unit_price": 1500.0,
+      "billed_amount": 1500.0
+    },
+    {
+      "line_id": 3,
+      "description": "CBC w/ diff & Widal",
+      "service_date": "2026-07-16",
+      "quantity": 1,
+      "unit_price": 1500.0,
+      "billed_amount": 1500.0
+    },
+    {
+      "line_id": 4,
+      "description": "Registration Charges & Gloves",
+      "service_date": "2026-07-15",
+      "quantity": 1,
+      "unit_price": 1000.0,
+      "billed_amount": 1000.0
+    },
+    {
+      "line_id": 5,
+      "description": "Inpatient Pharmacy",
+      "service_date": "2026-07-17",
+      "quantity": 1,
+      "unit_price": 14000.0,
+      "billed_amount": 14000.0
+    }
+  ],
+  "include_discharge_summary": true,
+  "scanned_bill": true,
+  "expected_decision": "partial_approve",
+  "expected_clause": "5.1",
+  "expected_issues": [
+    "duplicate_line_item",
+    "non_payable_consumable"
+  ],
+  "expected_approved_payout": 24750.0
+}

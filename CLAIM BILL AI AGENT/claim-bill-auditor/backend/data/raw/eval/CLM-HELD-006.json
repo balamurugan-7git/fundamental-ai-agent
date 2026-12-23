@@ -1,0 +1,43 @@
+{
+  "claim_code": "CLM-HELD-006",
+  "split": "heldout",
+  "policy_id": "POL-MEDIGUARD-2026",
+  "policy_start_date": "2024-06-01",
+  "patient_name": "Manoj Tiwari",
+  "id_patient_name": "Manoj Tiwari",
+  "policy_number": "MG-501006",
+  "hospital_name": "CareFirst Hospital",
+  "diagnosis": "Lower Respiratory Infection",
+  "procedure": "Inpatient Monitoring",
+  "admission_date": "2026-10-01",
+  "discharge_date": "2026-10-03",
+  "claim_submitted_date": "2026-10-06",
+  "room_category": "Standard",
+  "room_rent_per_day": 4500.0,
+  "days_admitted": 2,
+  "declared_total_billed": 21000.0,
+  "line_items": [
+    {
+      "line_id": 1,
+      "description": "Standard Room Rent",
+      "service_date": "2026-10-01",
+      "quantity": 2,
+      "unit_price": 4500.0,
+      "billed_amount": 9000.0
+    },
+    {
+      "line_id": 2,
+      "description": "Antibiotics & Diagnostics",
+      "service_date": "2026-10-02",
+      "quantity": 1,
+      "unit_price": 12000.0,
+      "billed_amount": 12000.0
+    }
+  ],
+  "include_discharge_summary": true,
+  "scanned_bill": true,
+  "expected_decision": "approve",
+  "expected_clause": "2.1",
+  "expected_issues": [],
+  "expected_approved_payout": 18900.0
+}

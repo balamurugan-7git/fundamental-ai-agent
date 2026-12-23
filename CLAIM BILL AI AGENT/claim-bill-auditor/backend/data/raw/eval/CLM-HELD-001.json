@@ -1,0 +1,51 @@
+{
+  "claim_code": "CLM-HELD-001",
+  "split": "heldout",
+  "policy_id": "POL-MEDIGUARD-2026",
+  "policy_start_date": "2023-05-01",
+  "patient_name": "Nandini Krishnan",
+  "id_patient_name": "Nandini Krishnan",
+  "policy_number": "MG-501001",
+  "hospital_name": "St. Jude Medical Trust",
+  "diagnosis": "Calculus Cholecystitis",
+  "procedure": "Lap. Cholecystectomy",
+  "admission_date": "2026-06-10",
+  "discharge_date": "2026-06-13",
+  "claim_submitted_date": "2026-06-20",
+  "room_category": "Twin Sharing",
+  "room_rent_per_day": 5000.0,
+  "days_admitted": 3,
+  "declared_total_billed": 80000.0,
+  "line_items": [
+    {
+      "line_id": 1,
+      "description": "Twin Sharing Ward Charges",
+      "service_date": "2026-06-10",
+      "quantity": 3,
+      "unit_price": 5000.0,
+      "billed_amount": 15000.0
+    },
+    {
+      "line_id": 2,
+      "description": "Lap. Cholecystectomy Package",
+      "service_date": "2026-06-11",
+      "quantity": 1,
+      "unit_price": 55000.0,
+      "billed_amount": 55000.0
+    },
+    {
+      "line_id": 3,
+      "description": "USG Abd & LFT Panel",
+      "service_date": "2026-06-10",
+      "quantity": 1,
+      "unit_price": 10000.0,
+      "billed_amount": 10000.0
+    }
+  ],
+  "include_discharge_summary": true,
+  "scanned_bill": false,
+  "expected_decision": "approve",
+  "expected_clause": "2.1",
+  "expected_issues": [],
+  "expected_approved_payout": 72000.0
+}

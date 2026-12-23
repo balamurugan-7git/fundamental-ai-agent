@@ -1,0 +1,45 @@
+{
+  "claim_code": "CLM-HELD-004",
+  "split": "heldout",
+  "policy_id": "POL-MEDIGUARD-2026",
+  "policy_start_date": "2024-01-01",
+  "patient_name": "Farhan Ali",
+  "id_patient_name": "Farhan Ali",
+  "policy_number": "MG-501004",
+  "hospital_name": "Beacon Memorial",
+  "diagnosis": "Asthma Exacerbation",
+  "procedure": null,
+  "admission_date": "2026-09-02",
+  "discharge_date": "2026-09-04",
+  "claim_submitted_date": "2026-09-09",
+  "room_category": "Standard",
+  "room_rent_per_day": 4000.0,
+  "days_admitted": 2,
+  "declared_total_billed": 20000.0,
+  "line_items": [
+    {
+      "line_id": 1,
+      "description": "Standard Room Rent",
+      "service_date": "2026-09-02",
+      "quantity": 2,
+      "unit_price": 4000.0,
+      "billed_amount": 8000.0
+    },
+    {
+      "line_id": 2,
+      "description": "Nebulizer & Steroids",
+      "service_date": "2026-09-03",
+      "quantity": 1,
+      "unit_price": 12000.0,
+      "billed_amount": 12000.0
+    }
+  ],
+  "include_discharge_summary": false,
+  "scanned_bill": false,
+  "expected_decision": "needs_info",
+  "expected_clause": "1.1",
+  "expected_issues": [
+    "missing_discharge_summary"
+  ],
+  "expected_approved_payout": 0.0
+}

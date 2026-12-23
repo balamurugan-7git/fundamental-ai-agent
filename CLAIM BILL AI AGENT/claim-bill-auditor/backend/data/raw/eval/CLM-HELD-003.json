@@ -1,0 +1,45 @@
+{
+  "claim_code": "CLM-HELD-003",
+  "split": "heldout",
+  "policy_id": "POL-MEDIGUARD-2026",
+  "policy_start_date": "2025-11-01",
+  "patient_name": "Lakshmi Narayan",
+  "id_patient_name": "Lakshmi Narayan",
+  "policy_number": "MG-501003",
+  "hospital_name": "Apex Surgical Hospital",
+  "diagnosis": "Left Inguinal Hernia",
+  "procedure": "Laparoscopic Hernioplasty",
+  "admission_date": "2026-08-10",
+  "discharge_date": "2026-08-12",
+  "claim_submitted_date": "2026-08-18",
+  "room_category": "Standard",
+  "room_rent_per_day": 4500.0,
+  "days_admitted": 2,
+  "declared_total_billed": 64000.0,
+  "line_items": [
+    {
+      "line_id": 1,
+      "description": "Standard Room Rent",
+      "service_date": "2026-08-10",
+      "quantity": 2,
+      "unit_price": 4500.0,
+      "billed_amount": 9000.0
+    },
+    {
+      "line_id": 2,
+      "description": "Hernioplasty Mesh & Surgery",
+      "service_date": "2026-08-11",
+      "quantity": 1,
+      "unit_price": 55000.0,
+      "billed_amount": 55000.0
+    }
+  ],
+  "include_discharge_summary": true,
+  "scanned_bill": false,
+  "expected_decision": "reject",
+  "expected_clause": "3.2",
+  "expected_issues": [
+    "specific_disease_waiting_period"
+  ],
+  "expected_approved_payout": 0.0
+}

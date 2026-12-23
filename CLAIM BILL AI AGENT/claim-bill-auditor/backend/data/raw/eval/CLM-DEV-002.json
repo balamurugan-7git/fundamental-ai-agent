@@ -1,0 +1,59 @@
+{
+  "claim_code": "CLM-DEV-002",
+  "split": "dev",
+  "policy_id": "POL-CARESHIELD-2026",
+  "policy_start_date": "2023-06-01",
+  "patient_name": "Priya Nair",
+  "id_patient_name": "Priya Nair",
+  "policy_number": "CS-991002",
+  "hospital_name": "Metro Heart Institute",
+  "diagnosis": "Community Acquired Pneumonia",
+  "procedure": "Inpatient IV Antibiotic Therapy",
+  "admission_date": "2026-05-10",
+  "discharge_date": "2026-05-14",
+  "claim_submitted_date": "2026-05-20",
+  "room_category": "General Ward",
+  "room_rent_per_day": 4000.0,
+  "days_admitted": 4,
+  "declared_total_billed": 42000.0,
+  "line_items": [
+    {
+      "line_id": 1,
+      "description": "General Ward Room Rent",
+      "service_date": "2026-05-10",
+      "quantity": 4,
+      "unit_price": 4000.0,
+      "billed_amount": 16000.0
+    },
+    {
+      "line_id": 2,
+      "description": "Chest X-Ray & Blood Culture",
+      "service_date": "2026-05-11",
+      "quantity": 1,
+      "unit_price": 4500.0,
+      "billed_amount": 4500.0
+    },
+    {
+      "line_id": 3,
+      "description": "Physician Consultation Fees",
+      "service_date": "2026-05-12",
+      "quantity": 4,
+      "unit_price": 1500.0,
+      "billed_amount": 6000.0
+    },
+    {
+      "line_id": 4,
+      "description": "IV Antibiotics & Nebulization",
+      "service_date": "2026-05-13",
+      "quantity": 1,
+      "unit_price": 15500.0,
+      "billed_amount": 15500.0
+    }
+  ],
+  "include_discharge_summary": true,
+  "scanned_bill": false,
+  "expected_decision": "approve",
+  "expected_clause": "2.1",
+  "expected_issues": [],
+  "expected_approved_payout": 42000.0
+}

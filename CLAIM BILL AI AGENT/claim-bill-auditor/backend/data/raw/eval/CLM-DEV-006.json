@@ -1,0 +1,45 @@
+{
+  "claim_code": "CLM-DEV-006",
+  "split": "dev",
+  "policy_id": "POL-CARESHIELD-2026",
+  "policy_start_date": "2024-01-01",
+  "patient_name": "Sneha Verma",
+  "id_patient_name": "Sneha Verma",
+  "policy_number": "CS-991006",
+  "hospital_name": "CityCare Hospital",
+  "diagnosis": "Viral Fever",
+  "procedure": null,
+  "admission_date": "2026-08-15",
+  "discharge_date": "2026-08-17",
+  "claim_submitted_date": "2026-08-22",
+  "room_category": "Standard",
+  "room_rent_per_day": 3500.0,
+  "days_admitted": 2,
+  "declared_total_billed": 15000.0,
+  "line_items": [
+    {
+      "line_id": 1,
+      "description": "Standard Room Rent",
+      "service_date": "2026-08-15",
+      "quantity": 2,
+      "unit_price": 3500.0,
+      "billed_amount": 7000.0
+    },
+    {
+      "line_id": 2,
+      "description": "Lab Panel & Medicines",
+      "service_date": "2026-08-16",
+      "quantity": 1,
+      "unit_price": 8000.0,
+      "billed_amount": 8000.0
+    }
+  ],
+  "include_discharge_summary": false,
+  "scanned_bill": false,
+  "expected_decision": "needs_info",
+  "expected_clause": "4.2",
+  "expected_issues": [
+    "missing_discharge_summary"
+  ],
+  "expected_approved_payout": 0.0
+}

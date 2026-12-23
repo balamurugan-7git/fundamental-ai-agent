@@ -1,0 +1,23 @@
+sum_insured: 600000.0
+initial_waiting_days: 30
+specific_waiting_days: 730
+specific_waiting_conditions:
+- Cataract
+- Hernia repair
+- Cholelithiasis
+- Sinusitis
+room_rent_limit_per_day: 6000.0
+copay_pct: 10.0
+filing_window_days: 30
+non_payable_keywords:
+- gloves
+- syringes
+- admission kit
+- thermometer
+- registration charges
+excluded_keywords:
+- Cosmetic procedures
+- experimental therapies
+- outpatient dental whitening
+policy_id: POL-MEDIGUARD-2026
+verified: false
