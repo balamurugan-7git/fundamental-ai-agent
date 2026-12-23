@@ -9,7 +9,8 @@ __pycache__/
 .pytest_cache/
 
 # Local databases & generated artifacts
-data/processed/
+**/data/processed/
+backend/data/processed/
 *.db
 *.sqlite3
 chroma_db/
